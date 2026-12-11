@@ -1,0 +1,7 @@
+nhom_ky_nang,buoi,diem_1_den_3,bang_chung (1 câu),viec_cu_the_truoc_Day24
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)",Day 16,3,"Đã phân tích ma trận phủ thiếu dữ liệu theo điều kiện ánh sáng và phụ kiện trong Day 23 (TODO-2).","Ôn lại quy trình lập kế hoạch thu thập bù theo ô thiếu."
+Synthetic & domain gap,Day 17–18,3,"Đã tách rõ ảnh synthetic khỏi tập test và không gắn cờ thiếu phiếu đồng ý cho synthetic trong kiem_cabin.py.","Kiểm tra kỹ domain gap giữa synthetic và ảnh thật khi đánh giá model."
+Pipeline & active learning,Day 19,3,"Đã thiết lập pipeline kiểm chéo tự động từ dữ liệu thô tới báo cáo cờ và kiểm thử hồi quy.","Thực hành thêm chọn mẫu ưu tiên theo độ không chắc chắn."
+Road elements & SVM,Day 20,2,"Đã cài đặt môi trường, phân clip theo session code D20-AI20k và dựng khung guideline/QC.","Hoàn thiện thêm bài tập gán nhãn track video trên CVAT."
+Gán nhãn DMS & OMS,Day 21–22,3,"Đã hoàn thành gán nhãn và nộp cả Day 21 DMS (50 điểm mốc + state) và Day 22 OMS (20 ảnh + 8 pose, 0 ERROR).","Rà soát nhanh lại các ca khó bị che khuất trước khi chốt release."
+"Cabin: thu, đồng ý, script QC",Day 23,3,"Hoàn thiện TODO-1..7 trong src/kiem_cabin.py đạt 40/40 điểm (recall 100%, precision 86.7% trên CAB-L01) và xác nhận 22 issue trên CAB-B01.","Mở rộng thêm các luật nâng cao (nhảy điểm, seat theo hông) khi có thời gian."
